@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lolipopai/.github/main/profile/banner.svg" alt="lolipopai" width="100%" />
+<img src="https://raw.githubusercontent.com/lolipopai/.github/main/profile/lolipopai-logo.jpg" alt="lolipopAI LLC" width="240" />
 
-# 🍭 lolipopai
+# lolipopAI LLC
 
 **Building AI-powered tools that make people's lives sweeter.**
 
